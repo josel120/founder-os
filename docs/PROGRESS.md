@@ -8,7 +8,7 @@ Rolling summary, ≤40 lines. Facts only. Per-task detail lives in the task card
 - Security model: owner-only access via `OWNER_EMAIL`, closed signup, every private query/mutation uses session owner + `id + owner_id + PRIVATE` (ADR-005/006/008/009/011).
 - Web layer (ADR-014, T-043): security headers, `noindex`, cookie-presence middleware for `/private` pages with a validated `?next=`, sign-out, closed `/register` page. `pnpm audit`: 0 advisories (T-044).
 - Migrations 0000..0011; production has all of them (0011 applied 2026-09-27 at 15:15 UTC) (0008–0010 applied 2026-09-27 by Claude with the owner's approval, after snapshot `pre-0008-20260927`). Historical rows were adopted per ADR-006.
-- Branch/PR per card (ADR-010). Merges, force pushes, pushes to `master`, real-data migrations and secrets stay human.
+- Branch/PR per card (ADR-010); T-103 (review) aligns `CLAUDE.md` with `/next-task` on delegation. Merges, force pushes, pushes to `master`, real-data migrations and secrets stay human.
 
 ## Phase 11: Polish and phone use (in progress)
 
