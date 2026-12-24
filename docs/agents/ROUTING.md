@@ -15,7 +15,7 @@ Send each task to the cheapest agent that can do it well. Save the scarce budget
 | Subagent | Model | Runs when |
 |---|---|---|
 | `scout` | haiku | Any search wider than 2–3 greps |
-| `implementer` | sonnet | Mechanical S/M cards |
+| `implementer` | sonnet | Mechanical M cards (S cards are implemented directly) |
 | `reviewer` | sonnet | Every card, before `review` |
 | `schema-reviewer` | sonnet | Also, when a card changes `src/db/schema` or adds a migration |
 | `privacy-auditor` | sonnet | Each phase's closing E2E card, and any card that adds routes outside `/private`, metadata, publishing, logging or outbound calls. Override to the stronger model for the pre-public audits in phases 6–7 |
